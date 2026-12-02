@@ -11,11 +11,11 @@ class Needy < Formula
   # during validation. Select the archive by CPU here; the macOS requirement
   # rejects Linux installation before it can use this URL.
   if Hardware::CPU.arm?
-    url "https://github.com/needy-dev/needy/releases/download/v0.0.30/needy-aarch64-apple-darwin.tar.gz"
-    sha256 "35cb8ac775c27ea253de0bd9fc7047f7d4b04bf9b972a60cfe177f8e6dfeabe0"
+    url "https://github.com/needy-dev/needy/releases/download/v0.0.31/needy-aarch64-apple-darwin.tar.gz"
+    sha256 "7f773c5dc45b6bb742c89dabdb0a89715763d888e24c5def0f0bbd5e4562c4b9"
   elsif Hardware::CPU.intel?
-    url "https://github.com/needy-dev/needy/releases/download/v0.0.30/needy-x86_64-apple-darwin.tar.gz"
-    sha256 "0c03bf48528ae1d3d165e897e06619c5c97792b5ba202fbfa0345ad7c70299b0"
+    url "https://github.com/needy-dev/needy/releases/download/v0.0.31/needy-x86_64-apple-darwin.tar.gz"
+    sha256 "330a122f5b1828eb0db69816f52c576989fe80392047c1f60485df7bb8269f8f"
   end
 
   # NOTICE: Homebrew's cleaner makes every file it does not recognise as an
@@ -48,6 +48,6 @@ class Needy < Formula
   end
 
   test do
-    assert_equal "needy 0.0.30", shell_output("#{bin}/needy --version").strip
+    assert_equal "needy 0.0.31", shell_output("#{bin}/needy --version").strip
   end
 end
